@@ -31,3 +31,13 @@ After replaying all three models, install the packages in requirements-plot.txt 
 The script combines the archived SOP lineage panel, three node-derived Gantt charts and daily labor from reference.csv (the Figure 3b schedule). It writes PDF, SVG and PNG to the output directory. See [the draft extraction example](SOP_TO_NODE.md) for a worker-reviewed handoff from prose to nodes.
 
 ![Published case, three model schedules and the deterministic reference](Figure_4.png)
+
+## Revision materials
+
+- [First shift messages](first_shift_messages.json) contains the system prompt, initial task input, and first feasible menu from the retained DeepSeek Chat run. This file contains message bodies. The live runner constructs subsequent menus from the remaining workload and prior selections.
+- [Call records](call_records.csv) lists the 15 accepted shift selections in Figure 4. Each endpoint supplied one complete run of five sequential decisions. The table gives the request settings, date provenance, and response token counts.
+- [Selection policy results](baseline_results.csv) reports the first-offered rule, the greedy rule, an exact expectation for uniform random choices, and the three recorded schedules. Run the following offline from the repository root.
+
+      python benchmark/setup_harness/baseline.py
+
+The script writes results/baseline_results.csv under this directory, or uses the directory specified in SATO_OUTPUT.

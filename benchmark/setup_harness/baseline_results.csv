@@ -1,0 +1,7 @@
+﻿policy,pattern_ids,overnight_splits,peak_daily_labor_min,mean_abs_deviation_from_452_min
+First offered,1 23 17 15 7,6,510,30.4
+Fewest new splits then closest to weekly mean,8 5 2 20 11,3,490,22.4
+deepseek-chat,5 8 1 23 21,5,500,34.4
+deepseek-reasoner,5 8 2 17 14,3,490,22.4
+qwen3.8-27b,8 5 2 17 14,3,490,22.4
+Uniform choice per shift (exact expectation),,3.8571974206349204,500.81636904761905,25.907214285714286
