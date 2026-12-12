@@ -47,17 +47,3 @@ The offline reproduction checks 14 archived tables and requires no API credentia
 ## Cite this work
 
 Zhang, Y., Zhu, T., Lv, C., Lu, Z., Shen, J., Lu, Y., & Guo, Z.-H. (2026). *SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders*. arXiv:2612.14434. https://arxiv.org/abs/2612.14434
-
-<details>
-<summary>Earlier prototypes (not used in the paper)</summary>
-
-| Path | Contents |
-|---|---|
-| `prototype/collector/` | Mobile timing-collection service (SQLite + HTTP) used for operator review |
-| `prototype/scheduler-js/` | Multi-worker, resource-constrained minute scheduler prototype |
-| `prototype/viewer/` | Workflow node canvas for inspecting typed node JSON |
-| `prototype/presentation/` | Standalone slides showing a separate accepted project case |
-| `prototype/benchmark-scheduling/` | Independent cross-model planning benchmark |
-| `prototype/docs/`, `prototype/examples/` | Node-specification draft and example workflow JSON |
-
-</details>
