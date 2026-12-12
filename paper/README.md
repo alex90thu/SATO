@@ -32,3 +32,9 @@ The input snapshots expose the fields needed for the calculations. Source export
 The build compares 14 reconstructed tables with canonical row hashes from the original CSV exports in inputs/result_hashes.json. Electricity values are rounded to five decimal places for this comparison.
 
 [December tariff periods and itemized SATO electricity costs (Tables S2 and S3)](tariff_tables.md). The build writes tariff_breakdown.csv for both plans and verifies each total. The public node registry includes equipment_min. Reproduction verifies the maximum of labor and equipment time for every row.
+
+## Revision materials
+
+- [Node-level electricity estimates](node_energy/README.md) provide the calculation, archived inputs and four-city results used in the reviewer response. The command above reproduces the original preprint tables.
+- [Workload candidates](inputs/workload_candidates.csv) records the batch mixes eligible for the fixed-workload case. The search generated this list with one B batch.
+- [Figure 4 model calls and selection policies](../benchmark/setup_harness/README.md#revision-materials) provides the archived call parameters and the offline baseline command.

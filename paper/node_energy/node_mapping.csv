@@ -1,0 +1,247 @@
+plan,batch,sequence,unit,start,end,task_id,equipment_min,instrument,power_kw,status
+Reference,A1,1,1,D1 08:00,D1 08:10,1001,10,,,unpriced_or_continuous_proxy
+Reference,A1,2,2,D1 08:10,D1 08:20,1002,10,Precision balance,0.02,matched
+Reference,A1,3,3,D1 08:20,D1 08:30,1003,10,,,unpriced_or_continuous_proxy
+Reference,A1,6,6,D1 08:30,D1 08:40,1004,10,Clean bench,0.5,matched
+Reference,A1,7,7,D1 08:40,D1 08:50,1004,10,Clean bench,0.5,matched
+Reference,A1,15,15,D1 10:00,D1 10:10,1006,10,Clean bench,0.5,matched
+Reference,A1,25,25,D1 11:40,D1 11:40,1008,0,,,unpriced_or_continuous_proxy
+Reference,A1,26,26,D1 11:40,D1 11:40,1008,0,,,unpriced_or_continuous_proxy
+Reference,A2,1,1,D1 11:40,D1 11:50,1001,10,,,unpriced_or_continuous_proxy
+Reference,A2,2,2,D1 11:50,D1 12:00,1002,10,Precision balance,0.02,matched
+Reference,A2,3,3,D1 12:00,D1 12:10,1003,10,,,unpriced_or_continuous_proxy
+Reference,A2,6,6,D1 12:10,D1 12:20,1004,10,Clean bench,0.5,matched
+Reference,A2,7,7,D1 12:20,D1 12:30,1004,10,Clean bench,0.5,matched
+Reference,A2,15,15,D1 13:40,D1 13:50,1006,10,Clean bench,0.5,matched
+Reference,A2,25,25,D1 15:20,D1 15:20,1008,0,,,unpriced_or_continuous_proxy
+Reference,A2,26,26,D1 15:20,D1 15:20,1008,0,,,unpriced_or_continuous_proxy
+Reference,A3,1,1,D2 08:00,D2 08:10,1001,10,,,unpriced_or_continuous_proxy
+Reference,A3,2,2,D2 08:10,D2 08:20,1002,10,Precision balance,0.02,matched
+Reference,A3,3,3,D2 08:20,D2 08:30,1003,10,,,unpriced_or_continuous_proxy
+Reference,A3,6,6,D2 08:30,D2 08:40,1004,10,Clean bench,0.5,matched
+Reference,A3,7,7,D2 08:40,D2 08:50,1004,10,Clean bench,0.5,matched
+Reference,A3,15,15,D2 10:00,D2 10:10,1006,10,Clean bench,0.5,matched
+Reference,A3,25,25,D2 11:40,D2 11:40,1008,0,,,unpriced_or_continuous_proxy
+Reference,A3,26,26,D2 11:40,D2 11:40,1008,0,,,unpriced_or_continuous_proxy
+Reference,C1,1,226,D2 11:40,D2 11:50,3001,10,Precision balance,0.02,matched
+Reference,C1,2,227,D2 11:50,D2 12:00,3001,10,Precision balance,0.02,matched
+Reference,C1,3,228,D2 12:00,D2 12:10,3001,10,Precision balance,0.02,matched
+Reference,C1,4,229,D2 12:10,D2 12:20,3001,10,Precision balance,0.02,matched
+Reference,C1,5,230,D2 12:20,D2 12:30,3001,10,Precision balance,0.02,matched
+Reference,C1,9,234,D2 13:00,D2 13:10,3004,0,,,unpriced_or_continuous_proxy
+Reference,C1,10,235,D2 13:10,D2 13:20,3004,0,,,unpriced_or_continuous_proxy
+Reference,C1,11,236,D2 13:20,D2 13:30,3004,0,,,unpriced_or_continuous_proxy
+Reference,C1,12,237,D2 13:30,D2 13:40,3005,0,,,unpriced_or_continuous_proxy
+Reference,C1,16,241,D2 14:10,D2 14:20,3008,10,,,unpriced_or_continuous_proxy
+Reference,C1,17,242,D2 14:20,D2 14:30,3009,10,,,unpriced_or_continuous_proxy
+Reference,C1,18,243,D2 14:30,D2 14:40,3009,10,,,unpriced_or_continuous_proxy
+Reference,C2,1,226,D3 08:00,D3 08:10,3001,10,Precision balance,0.02,matched
+Reference,C2,2,227,D3 08:10,D3 08:20,3001,10,Precision balance,0.02,matched
+Reference,C2,3,228,D3 08:20,D3 08:30,3001,10,Precision balance,0.02,matched
+Reference,C2,4,229,D3 08:30,D3 08:40,3001,10,Precision balance,0.02,matched
+Reference,C2,5,230,D3 08:40,D3 08:50,3001,10,Precision balance,0.02,matched
+Reference,C2,9,234,D3 09:20,D3 09:30,3004,0,,,unpriced_or_continuous_proxy
+Reference,C2,10,235,D3 09:30,D3 09:40,3004,0,,,unpriced_or_continuous_proxy
+Reference,C2,11,236,D3 09:40,D3 09:50,3004,0,,,unpriced_or_continuous_proxy
+Reference,C2,12,237,D3 09:50,D3 10:00,3005,0,,,unpriced_or_continuous_proxy
+Reference,C2,16,241,D3 10:30,D3 10:40,3008,10,,,unpriced_or_continuous_proxy
+Reference,C2,17,242,D3 10:40,D3 10:50,3009,10,,,unpriced_or_continuous_proxy
+Reference,C2,18,243,D3 10:50,D3 11:00,3009,10,,,unpriced_or_continuous_proxy
+Reference,C3,1,226,D3 11:10,D3 11:20,3001,10,Precision balance,0.02,matched
+Reference,C3,2,227,D3 11:20,D3 11:30,3001,10,Precision balance,0.02,matched
+Reference,C3,3,228,D3 11:30,D3 11:40,3001,10,Precision balance,0.02,matched
+Reference,C3,4,229,D3 11:40,D3 11:50,3001,10,Precision balance,0.02,matched
+Reference,C3,5,230,D3 11:50,D3 12:00,3001,10,Precision balance,0.02,matched
+Reference,C3,9,234,D3 12:30,D3 12:40,3004,0,,,unpriced_or_continuous_proxy
+Reference,C3,10,235,D3 12:40,D3 12:50,3004,0,,,unpriced_or_continuous_proxy
+Reference,C3,11,236,D3 12:50,D3 13:00,3004,0,,,unpriced_or_continuous_proxy
+Reference,C3,12,237,D3 13:00,D3 13:10,3005,0,,,unpriced_or_continuous_proxy
+Reference,C3,16,241,D3 13:40,D3 13:50,3008,10,,,unpriced_or_continuous_proxy
+Reference,C3,17,242,D3 13:50,D3 14:00,3009,10,,,unpriced_or_continuous_proxy
+Reference,C3,18,243,D3 14:00,D3 14:10,3009,10,,,unpriced_or_continuous_proxy
+Reference,C4,1,226,D4 08:00,D4 08:10,3001,10,Precision balance,0.02,matched
+Reference,C4,2,227,D4 08:10,D4 08:20,3001,10,Precision balance,0.02,matched
+Reference,C4,3,228,D4 08:20,D4 08:30,3001,10,Precision balance,0.02,matched
+Reference,C4,4,229,D4 08:30,D4 08:40,3001,10,Precision balance,0.02,matched
+Reference,C4,5,230,D4 08:40,D4 08:50,3001,10,Precision balance,0.02,matched
+Reference,C4,9,234,D4 09:20,D4 09:30,3004,0,,,unpriced_or_continuous_proxy
+Reference,C4,10,235,D4 09:30,D4 09:40,3004,0,,,unpriced_or_continuous_proxy
+Reference,C4,11,236,D4 09:40,D4 09:50,3004,0,,,unpriced_or_continuous_proxy
+Reference,C4,12,237,D4 09:50,D4 10:00,3005,0,,,unpriced_or_continuous_proxy
+Reference,C4,16,241,D4 10:30,D4 10:40,3008,10,,,unpriced_or_continuous_proxy
+Reference,C4,17,242,D4 10:40,D4 10:50,3009,10,,,unpriced_or_continuous_proxy
+Reference,C4,18,243,D4 10:50,D4 11:00,3009,10,,,unpriced_or_continuous_proxy
+Reference,C5,1,226,D4 11:10,D4 11:20,3001,10,Precision balance,0.02,matched
+Reference,C5,2,227,D4 11:20,D4 11:30,3001,10,Precision balance,0.02,matched
+Reference,C5,3,228,D4 11:30,D4 11:40,3001,10,Precision balance,0.02,matched
+Reference,C5,4,229,D4 11:40,D4 11:50,3001,10,Precision balance,0.02,matched
+Reference,C5,5,230,D4 11:50,D4 12:00,3001,10,Precision balance,0.02,matched
+Reference,C5,9,234,D4 12:30,D4 12:40,3004,0,,,unpriced_or_continuous_proxy
+Reference,C5,10,235,D4 12:40,D4 12:50,3004,0,,,unpriced_or_continuous_proxy
+Reference,C5,11,236,D4 12:50,D4 13:00,3004,0,,,unpriced_or_continuous_proxy
+Reference,C5,12,237,D4 13:00,D4 13:10,3005,0,,,unpriced_or_continuous_proxy
+Reference,C5,16,241,D4 13:40,D4 13:50,3008,10,,,unpriced_or_continuous_proxy
+Reference,C5,17,242,D4 13:50,D4 14:00,3009,10,,,unpriced_or_continuous_proxy
+Reference,C5,18,243,D4 14:00,D4 14:10,3009,10,,,unpriced_or_continuous_proxy
+Reference,C6,1,226,D5 08:00,D5 08:10,3001,10,Precision balance,0.02,matched
+Reference,C6,2,227,D5 08:10,D5 08:20,3001,10,Precision balance,0.02,matched
+Reference,C6,3,228,D5 08:20,D5 08:30,3001,10,Precision balance,0.02,matched
+Reference,C6,4,229,D5 08:30,D5 08:40,3001,10,Precision balance,0.02,matched
+Reference,C6,5,230,D5 08:40,D5 08:50,3001,10,Precision balance,0.02,matched
+Reference,C6,9,234,D5 09:20,D5 09:30,3004,0,,,unpriced_or_continuous_proxy
+Reference,C6,10,235,D5 09:30,D5 09:40,3004,0,,,unpriced_or_continuous_proxy
+Reference,C6,11,236,D5 09:40,D5 09:50,3004,0,,,unpriced_or_continuous_proxy
+Reference,C6,12,237,D5 09:50,D5 10:00,3005,0,,,unpriced_or_continuous_proxy
+Reference,C6,16,241,D5 10:30,D5 10:40,3008,10,,,unpriced_or_continuous_proxy
+Reference,C6,17,242,D5 10:40,D5 10:50,3009,10,,,unpriced_or_continuous_proxy
+Reference,C6,18,243,D5 10:50,D5 11:00,3009,10,,,unpriced_or_continuous_proxy
+Reference,C7,1,226,D5 11:10,D5 11:20,3001,10,Precision balance,0.02,matched
+Reference,C7,2,227,D5 11:20,D5 11:30,3001,10,Precision balance,0.02,matched
+Reference,C7,3,228,D5 11:30,D5 11:40,3001,10,Precision balance,0.02,matched
+Reference,C7,4,229,D5 11:40,D5 11:50,3001,10,Precision balance,0.02,matched
+Reference,C7,5,230,D5 11:50,D5 12:00,3001,10,Precision balance,0.02,matched
+Reference,C7,9,234,D5 12:30,D5 12:40,3004,0,,,unpriced_or_continuous_proxy
+Reference,C7,10,235,D5 12:40,D5 12:50,3004,0,,,unpriced_or_continuous_proxy
+Reference,C7,11,236,D5 12:50,D5 13:00,3004,0,,,unpriced_or_continuous_proxy
+Reference,C7,12,237,D5 13:00,D5 13:10,3005,0,,,unpriced_or_continuous_proxy
+Reference,C7,16,241,D5 13:40,D5 13:50,3008,10,,,unpriced_or_continuous_proxy
+Reference,C7,17,242,D5 13:50,D5 14:00,3009,10,,,unpriced_or_continuous_proxy
+Reference,C7,18,243,D5 14:00,D5 14:10,3009,10,,,unpriced_or_continuous_proxy
+Reference,B1,1,404,D8 08:00,D8 08:10,6001,10,Precision balance,0.02,matched
+Reference,B1,2,405,D8 08:10,D8 08:20,6001,10,Precision balance,0.02,matched
+Reference,B1,3,406,D8 08:20,D8 08:30,6001,10,Precision balance,0.02,matched
+Reference,B1,4,407,D8 08:30,D8 08:40,6001,10,Precision balance,0.02,matched
+Reference,B1,5,408,D8 08:40,D8 08:50,6001,10,Precision balance,0.02,matched
+Reference,B1,6,409,D8 08:50,D8 09:00,6001,10,Precision balance,0.02,matched
+Reference,B1,7,410,D8 09:00,D8 09:10,6001,10,Precision balance,0.02,matched
+Reference,B1,8,411,D8 09:10,D8 09:20,6001,10,Precision balance,0.02,matched
+Reference,B1,20,423,D8 11:10,D8 11:20,6004,10,,,unpriced_or_continuous_proxy
+Reference,B1,21,424,D8 11:20,D8 11:30,6004,10,,,unpriced_or_continuous_proxy
+Reference,B1,22,425,D8 11:30,D8 11:40,6004,10,,,unpriced_or_continuous_proxy
+Reference,B1,23,426,D8 11:40,D8 11:50,6004,10,,,unpriced_or_continuous_proxy
+Reference,B1,24,427,D8 11:50,D8 12:00,6004,10,,,unpriced_or_continuous_proxy
+Reference,B1,25,428,D8 12:00,D8 12:10,6005,10,Clean bench,0.5,matched
+Reference,B1,30,433,D8 12:50,D8 13:00,6006,0,,,unpriced_or_continuous_proxy
+SATO,C1,1,226,D1 08:00,D1 08:10,3001,10,Precision balance,0.02,matched
+SATO,C1,2,227,D1 08:10,D1 08:20,3001,10,Precision balance,0.02,matched
+SATO,C1,3,228,D1 08:20,D1 08:30,3001,10,Precision balance,0.02,matched
+SATO,C1,4,229,D1 08:30,D1 08:40,3001,10,Precision balance,0.02,matched
+SATO,C1,5,230,D1 08:40,D1 08:50,3001,10,Precision balance,0.02,matched
+SATO,C1,9,234,D1 09:20,D1 09:30,3004,0,,,unpriced_or_continuous_proxy
+SATO,C1,10,235,D1 09:30,D1 09:40,3004,0,,,unpriced_or_continuous_proxy
+SATO,C1,11,236,D1 09:40,D1 09:50,3004,0,,,unpriced_or_continuous_proxy
+SATO,C1,12,237,D1 09:50,D1 10:00,3005,0,,,unpriced_or_continuous_proxy
+SATO,C1,16,241,D1 10:30,D1 10:40,3008,10,,,unpriced_or_continuous_proxy
+SATO,C1,17,242,D1 10:40,D1 10:50,3009,10,,,unpriced_or_continuous_proxy
+SATO,C1,18,243,D1 10:50,D1 11:00,3009,10,,,unpriced_or_continuous_proxy
+SATO,C2,1,226,D1 11:10,D1 11:20,3001,10,Precision balance,0.02,matched
+SATO,C2,2,227,D1 11:20,D1 11:30,3001,10,Precision balance,0.02,matched
+SATO,C2,3,228,D1 11:30,D1 11:40,3001,10,Precision balance,0.02,matched
+SATO,C2,4,229,D1 11:40,D1 11:50,3001,10,Precision balance,0.02,matched
+SATO,C2,5,230,D1 11:50,D1 12:00,3001,10,Precision balance,0.02,matched
+SATO,C2,9,234,D1 12:30,D1 12:40,3004,0,,,unpriced_or_continuous_proxy
+SATO,C2,10,235,D1 12:40,D1 12:50,3004,0,,,unpriced_or_continuous_proxy
+SATO,C2,11,236,D1 12:50,D1 13:00,3004,0,,,unpriced_or_continuous_proxy
+SATO,C2,12,237,D1 13:00,D1 13:10,3005,0,,,unpriced_or_continuous_proxy
+SATO,C3,1,226,D1 13:30,D1 13:40,3001,10,Precision balance,0.02,matched
+SATO,C3,2,227,D1 13:40,D1 13:50,3001,10,Precision balance,0.02,matched
+SATO,C3,3,228,D1 13:50,D1 14:00,3001,10,Precision balance,0.02,matched
+SATO,C3,4,229,D1 14:00,D1 14:10,3001,10,Precision balance,0.02,matched
+SATO,C3,5,230,D1 14:10,D1 14:20,3001,10,Precision balance,0.02,matched
+SATO,C3,9,234,D1 14:50,D1 15:00,3004,0,,,unpriced_or_continuous_proxy
+SATO,C3,10,235,D1 15:00,D1 15:10,3004,0,,,unpriced_or_continuous_proxy
+SATO,C3,11,236,D1 15:10,D1 15:20,3004,0,,,unpriced_or_continuous_proxy
+SATO,C3,12,237,D1 15:20,D1 15:30,3005,0,,,unpriced_or_continuous_proxy
+SATO,C2,16,241,D2 08:10,D2 08:20,3008,10,,,unpriced_or_continuous_proxy
+SATO,C2,17,242,D2 08:20,D2 08:30,3009,10,,,unpriced_or_continuous_proxy
+SATO,C2,18,243,D2 08:30,D2 08:40,3009,10,,,unpriced_or_continuous_proxy
+SATO,C3,16,241,D2 09:00,D2 09:10,3008,10,,,unpriced_or_continuous_proxy
+SATO,C3,17,242,D2 09:10,D2 09:20,3009,10,,,unpriced_or_continuous_proxy
+SATO,C3,18,243,D2 09:20,D2 09:30,3009,10,,,unpriced_or_continuous_proxy
+SATO,C4,1,226,D2 09:40,D2 09:50,3001,10,Precision balance,0.02,matched
+SATO,C4,2,227,D2 09:50,D2 10:00,3001,10,Precision balance,0.02,matched
+SATO,C4,3,228,D2 10:00,D2 10:10,3001,10,Precision balance,0.02,matched
+SATO,C4,4,229,D2 10:10,D2 10:20,3001,10,Precision balance,0.02,matched
+SATO,C4,5,230,D2 10:20,D2 10:30,3001,10,Precision balance,0.02,matched
+SATO,C4,9,234,D2 11:00,D2 11:10,3004,0,,,unpriced_or_continuous_proxy
+SATO,C4,10,235,D2 11:10,D2 11:20,3004,0,,,unpriced_or_continuous_proxy
+SATO,C4,11,236,D2 11:20,D2 11:30,3004,0,,,unpriced_or_continuous_proxy
+SATO,C4,12,237,D2 11:30,D2 11:40,3005,0,,,unpriced_or_continuous_proxy
+SATO,C4,16,241,D2 12:10,D2 12:20,3008,10,,,unpriced_or_continuous_proxy
+SATO,C4,17,242,D2 12:20,D2 12:30,3009,10,,,unpriced_or_continuous_proxy
+SATO,C4,18,243,D2 12:30,D2 12:40,3009,10,,,unpriced_or_continuous_proxy
+SATO,C5,1,226,D2 12:50,D2 13:00,3001,10,Precision balance,0.02,matched
+SATO,C5,2,227,D2 13:00,D2 13:10,3001,10,Precision balance,0.02,matched
+SATO,C5,3,228,D2 13:10,D2 13:20,3001,10,Precision balance,0.02,matched
+SATO,C5,4,229,D2 13:20,D2 13:30,3001,10,Precision balance,0.02,matched
+SATO,C5,5,230,D2 13:30,D2 13:40,3001,10,Precision balance,0.02,matched
+SATO,C5,9,234,D2 14:10,D2 14:20,3004,0,,,unpriced_or_continuous_proxy
+SATO,C5,10,235,D2 14:20,D2 14:30,3004,0,,,unpriced_or_continuous_proxy
+SATO,C5,11,236,D2 14:30,D2 14:40,3004,0,,,unpriced_or_continuous_proxy
+SATO,C5,12,237,D2 14:40,D2 14:50,3005,0,,,unpriced_or_continuous_proxy
+SATO,C5,16,241,D2 15:20,D2 15:30,3008,10,,,unpriced_or_continuous_proxy
+SATO,C5,17,242,D2 15:30,D2 15:40,3009,10,,,unpriced_or_continuous_proxy
+SATO,C5,18,243,D2 15:40,D2 15:50,3009,10,,,unpriced_or_continuous_proxy
+SATO,A1,1,1,D3 08:00,D3 08:10,1001,10,,,unpriced_or_continuous_proxy
+SATO,A1,2,2,D3 08:10,D3 08:20,1002,10,Precision balance,0.02,matched
+SATO,A1,3,3,D3 08:20,D3 08:30,1003,10,,,unpriced_or_continuous_proxy
+SATO,A1,6,6,D3 08:30,D3 08:40,1004,10,Clean bench,0.5,matched
+SATO,A1,7,7,D3 08:40,D3 08:50,1004,10,Clean bench,0.5,matched
+SATO,A1,15,15,D3 10:00,D3 10:10,1006,10,Clean bench,0.5,matched
+SATO,A1,25,25,D3 11:40,D3 11:40,1008,0,,,unpriced_or_continuous_proxy
+SATO,A1,26,26,D3 11:40,D3 11:40,1008,0,,,unpriced_or_continuous_proxy
+SATO,A2,1,1,D3 11:40,D3 11:50,1001,10,,,unpriced_or_continuous_proxy
+SATO,A2,2,2,D3 11:50,D3 12:00,1002,10,Precision balance,0.02,matched
+SATO,A2,3,3,D3 12:00,D3 12:10,1003,10,,,unpriced_or_continuous_proxy
+SATO,A2,6,6,D3 12:10,D3 12:20,1004,10,Clean bench,0.5,matched
+SATO,A2,7,7,D3 12:20,D3 12:30,1004,10,Clean bench,0.5,matched
+SATO,A2,15,15,D3 13:40,D3 13:50,1006,10,Clean bench,0.5,matched
+SATO,A2,25,25,D3 15:20,D3 15:20,1008,0,,,unpriced_or_continuous_proxy
+SATO,A2,26,26,D3 15:20,D3 15:20,1008,0,,,unpriced_or_continuous_proxy
+SATO,B1,1,404,D4 08:00,D4 08:10,6001,10,Precision balance,0.02,matched
+SATO,B1,2,405,D4 08:10,D4 08:20,6001,10,Precision balance,0.02,matched
+SATO,B1,3,406,D4 08:20,D4 08:30,6001,10,Precision balance,0.02,matched
+SATO,B1,4,407,D4 08:30,D4 08:40,6001,10,Precision balance,0.02,matched
+SATO,B1,5,408,D4 08:40,D4 08:50,6001,10,Precision balance,0.02,matched
+SATO,B1,6,409,D4 08:50,D4 09:00,6001,10,Precision balance,0.02,matched
+SATO,B1,7,410,D4 09:00,D4 09:10,6001,10,Precision balance,0.02,matched
+SATO,B1,8,411,D4 09:10,D4 09:20,6001,10,Precision balance,0.02,matched
+SATO,B1,20,423,D4 11:10,D4 11:20,6004,10,,,unpriced_or_continuous_proxy
+SATO,B1,21,424,D4 11:20,D4 11:30,6004,10,,,unpriced_or_continuous_proxy
+SATO,B1,22,425,D4 11:30,D4 11:40,6004,10,,,unpriced_or_continuous_proxy
+SATO,B1,23,426,D4 11:40,D4 11:50,6004,10,,,unpriced_or_continuous_proxy
+SATO,B1,24,427,D4 11:50,D4 12:00,6004,10,,,unpriced_or_continuous_proxy
+SATO,B1,25,428,D4 12:00,D4 12:10,6005,10,Clean bench,0.5,matched
+SATO,B1,30,433,D4 12:50,D4 13:00,6006,0,,,unpriced_or_continuous_proxy
+SATO,C6,1,226,D4 13:00,D4 13:10,3001,10,Precision balance,0.02,matched
+SATO,C6,2,227,D4 13:10,D4 13:20,3001,10,Precision balance,0.02,matched
+SATO,C6,3,228,D4 13:20,D4 13:30,3001,10,Precision balance,0.02,matched
+SATO,C6,4,229,D4 13:30,D4 13:40,3001,10,Precision balance,0.02,matched
+SATO,C6,5,230,D4 13:40,D4 13:50,3001,10,Precision balance,0.02,matched
+SATO,C6,9,234,D4 14:20,D4 14:30,3004,0,,,unpriced_or_continuous_proxy
+SATO,C6,10,235,D4 14:30,D4 14:40,3004,0,,,unpriced_or_continuous_proxy
+SATO,C6,11,236,D4 14:40,D4 14:50,3004,0,,,unpriced_or_continuous_proxy
+SATO,C6,12,237,D4 14:50,D4 15:00,3005,0,,,unpriced_or_continuous_proxy
+SATO,C6,16,241,D5 08:10,D5 08:20,3008,10,,,unpriced_or_continuous_proxy
+SATO,C6,17,242,D5 08:20,D5 08:30,3009,10,,,unpriced_or_continuous_proxy
+SATO,C6,18,243,D5 08:30,D5 08:40,3009,10,,,unpriced_or_continuous_proxy
+SATO,A3,1,1,D5 08:50,D5 09:00,1001,10,,,unpriced_or_continuous_proxy
+SATO,A3,2,2,D5 09:00,D5 09:10,1002,10,Precision balance,0.02,matched
+SATO,A3,3,3,D5 09:10,D5 09:20,1003,10,,,unpriced_or_continuous_proxy
+SATO,A3,6,6,D5 09:20,D5 09:30,1004,10,Clean bench,0.5,matched
+SATO,A3,7,7,D5 09:30,D5 09:40,1004,10,Clean bench,0.5,matched
+SATO,A3,15,15,D5 10:50,D5 11:00,1006,10,Clean bench,0.5,matched
+SATO,A3,25,25,D5 12:30,D5 12:30,1008,0,,,unpriced_or_continuous_proxy
+SATO,A3,26,26,D5 12:30,D5 12:30,1008,0,,,unpriced_or_continuous_proxy
+SATO,C7,1,226,D5 12:30,D5 12:40,3001,10,Precision balance,0.02,matched
+SATO,C7,2,227,D5 12:40,D5 12:50,3001,10,Precision balance,0.02,matched
+SATO,C7,3,228,D5 12:50,D5 13:00,3001,10,Precision balance,0.02,matched
+SATO,C7,4,229,D5 13:00,D5 13:10,3001,10,Precision balance,0.02,matched
+SATO,C7,5,230,D5 13:10,D5 13:20,3001,10,Precision balance,0.02,matched
+SATO,C7,9,234,D5 13:50,D5 14:00,3004,0,,,unpriced_or_continuous_proxy
+SATO,C7,10,235,D5 14:00,D5 14:10,3004,0,,,unpriced_or_continuous_proxy
+SATO,C7,11,236,D5 14:10,D5 14:20,3004,0,,,unpriced_or_continuous_proxy
+SATO,C7,12,237,D5 14:20,D5 14:30,3005,0,,,unpriced_or_continuous_proxy
+SATO,C7,16,241,D5 15:00,D5 15:10,3008,10,,,unpriced_or_continuous_proxy
+SATO,C7,17,242,D5 15:10,D5 15:20,3009,10,,,unpriced_or_continuous_proxy
+SATO,C7,18,243,D5 15:20,D5 15:30,3009,10,,,unpriced_or_continuous_proxy

@@ -1,0 +1,16 @@
+﻿phase,endpoint,shift,selected_pattern_id,access_date_Asia_Shanghai,date_source,max_tokens,reasoning_effort,temperature,top_p,finish_reason,prompt_tokens,completion_tokens,reported_reasoning_tokens
+Figure 4,deepseek-chat,1,5,2026-12-03,API created,3500,omitted,omitted,omitted,stop,2643,7,
+Figure 4,deepseek-chat,2,8,2026-12-03,API created,3500,omitted,omitted,omitted,stop,2788,7,
+Figure 4,deepseek-chat,3,1,2026-12-03,API created,3500,omitted,omitted,omitted,stop,2915,7,
+Figure 4,deepseek-chat,4,23,2026-12-03,API created,3500,omitted,omitted,omitted,stop,3045,7,
+Figure 4,deepseek-chat,5,21,2026-12-03,API created,3500,omitted,omitted,omitted,stop,3134,7,
+Figure 4,deepseek-reasoner,1,5,2026-12-03,local trace file modification date,16000,low,omitted,omitted,stop,2722,4844,4817
+Figure 4,deepseek-reasoner,2,8,2026-12-03,local trace file modification date,16000,low,omitted,omitted,stop,2866,4438,4409
+Figure 4,deepseek-reasoner,3,2,2026-12-03,local trace file modification date,16000,low,omitted,omitted,stop,2992,152,146
+Figure 4,deepseek-reasoner,4,17,2026-12-03,local trace file modification date,16000,low,omitted,omitted,stop,3100,148,139
+Figure 4,deepseek-reasoner,5,14,2026-12-03,local trace file modification date,16000,low,omitted,omitted,stop,3188,19,12
+Figure 4,qwen3.8-27b,1,8,2026-12-03,API created,3500,omitted,omitted,omitted,stop,2938,7,
+Figure 4,qwen3.8-27b,2,5,2026-12-03,API created,3500,omitted,omitted,omitted,stop,3176,7,
+Figure 4,qwen3.8-27b,3,2,2026-12-03,API created,3500,omitted,omitted,omitted,stop,3325,7,
+Figure 4,qwen3.8-27b,4,17,2026-12-03,API created,3500,omitted,omitted,omitted,stop,3455,8,
+Figure 4,qwen3.8-27b,5,14,2026-12-03,API created,3500,omitted,omitted,omitted,stop,3561,8,
