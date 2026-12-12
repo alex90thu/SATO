@@ -1,8 +1,8 @@
 # SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders
 
-Yanfei Zhang<sup>†</sup>, Tong Zhu<sup>†</sup>, Changhui Lv, Zehua Lu, Jiaqi Shen<sup>*</sup>, Yuming Lu<sup>*</sup>, Ze-Hua Guo<sup>*</sup>
+Yanfei Zhang<sup>†</sup>, Tong Zhu<sup>†</sup>, Changhui Lv, Zehua Lu, Jiaqi Shen<sup>&#42;</sup>, Yuming Lu<sup>&#42;</sup>, Ze-Hua Guo<sup>&#42;</sup>
 
-<sup>†</sup> Equal contribution. <sup>*</sup> Corresponding authors.
+<sup>†</sup> Equal contribution. <sup>&#42;</sup> Corresponding authors.
 
 **arXiv:2612.14434 · Preprint v1 · 9 December 2026**
 
