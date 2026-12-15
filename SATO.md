@@ -102,7 +102,7 @@ Figure 4 uses a separate feasibility check for five shifts. Each shift allows up
 
 ### 2.6. Software and reproduction materials
 
-The source code, archived inputs and reproduction instructions are available in the [SATO GitHub repository, release v1.1](https://github.com/alex90thu/SATO/releases/tag/v1.1) [10]. All file paths in this section are relative to the root of that release.
+The source code, archived inputs and reproduction instructions are available in the [SATO GitHub repository, release v1.2](https://github.com/alex90thu/SATO/releases/tag/v1.2) [10]. All file paths in this section are relative to the root of that release.
 
 The SOP-to-node example in `paper/split_example.py` converts a controlled English packaging instruction into action nodes with source spans, typed inputs and outputs, and a dependency link. The LLM drafting prompt and operator review instructions are in `benchmark/setup_harness/SOP_TO_NODE.md`, and the accompanying illustrative node JSON is in `benchmark/setup_harness/draft_nodes.json`.
 
@@ -246,7 +246,7 @@ Y.Z. and T.Z. contributed equally to this work. Y.Z. performed the fermentation 
 
 [9] Li J et al 2026 LabCompiler: A framework for verifiable human-machine laboratory execution from imperfect protocols arXiv:2610.19550 (preprint, not yet peer-reviewed). https://doi.org/10.48550/arXiv.2610.19550
 
-[10] Guo Z-H 2026 SATO software and figure data, revision v1.1. Versioned source code, recorded selections and replay instructions: https://github.com/alex90thu/SATO/releases/tag/v1.1
+[10] Guo Z-H 2026 SATO software and figure data, revision v1.2. Versioned source code, recorded selections and replay instructions: https://github.com/alex90thu/SATO/releases/tag/v1.2
 
 [11] Strbac G 2008 Demand side management: Benefits and challenges Energy Policy 36 4419–4426. https://doi.org/10.1016/j.enpol.2008.09.030
 
