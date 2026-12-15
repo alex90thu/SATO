@@ -233,7 +233,7 @@ Yanfei Zhang and Tong Zhu contributed equally to this work. Y.Z. and T.Z. jointl
 
 [9] Li J et al 2026 LabCompiler: A framework for verifiable human-machine laboratory execution from imperfect protocols arXiv:2610.19550 (preprint, not yet peer-reviewed). https://doi.org/10.48550/arXiv.2610.19550
 
-[10] Guo Z-H 2026 SATO software and figure data, revision v1.0. Versioned source code, recorded selections and replay instructions: https://github.com/alex90thu/sop-workflow/tree/v1.0
+[10] Guo Z-H 2026 SATO software and figure data, revision v1.0. Versioned source code, recorded selections and replay instructions: https://github.com/alex90thu/SATO/tree/v1.0
 
 [11] Strbac G 2008 Demand side management: Benefits and challenges Energy Policy 36 4419–4426. https://doi.org/10.1016/j.enpol.2008.09.030
 
