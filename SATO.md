@@ -196,7 +196,7 @@ The first-offered policy split six batches and peaked at 510 min of daily labor,
 
 The host therefore establishes schedule feasibility and can generate complete work orders using a deterministic selection policy. The language model serves as a replaceable selector among feasible shift patterns: on the evaluated workload, the greedy policy matched the best observed model schedules on all three metrics, and the recorded model runs completed five-shift schedules through the same selection interface. Table 2 compares three offline selection policies with one recorded run per endpoint on the same eleven-batch workload, using the recorded endpoint-specific settings. We used the three general-purpose endpoints without retraining and supplied the same scheduling instructions for the reviewed SSF workload.
 
-The case study used one SSF collection and operator-entered timing estimates. The reported feasibility applies to the reviewed SSF node registry, the operator-entered durations, and the overnight checkpoint used in this case.
+The case study used one SSF collection and operator-entered timing estimates. The reported feasibility applies to the reviewed SSF node registry, the operator-entered durations, and the overnight checkpoint used in this case. We will further improve this work in the future, for example by extending SATO to an additional, non-deliberately-selected SOP collection with independently measured timings to test the harness's external validity under more general workloads.
 
 ### 3.6. Terminology and count hierarchy
 
