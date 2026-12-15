@@ -6,7 +6,7 @@ Yanfei Zhang<sup>†</sup>, Tong Zhu<sup>†</sup>, Changhui Lv, Zehua Lu, Jiaqi
 
 **arXiv:2612.14434 · Preprint v1 · 9 December 2026**
 
-[Preprint PDF](https://arxiv.org/pdf/2612.14434) · [Read online (HTML)](https://arxiv.org/html/2612.14434v1) · [Reproduce the figures](paper/README.md) · [Scheduling harness](benchmark/setup_harness/README.md)
+[Preprint PDF](https://arxiv.org/pdf/2612.14434) · [Read online (HTML)](https://arxiv.org/html/2612.14434v1) · [Manuscript](SATO.md) · [Reproduce the figures](paper/README.md) · [Scheduling harness](benchmark/setup_harness/README.md)
 
 Standard operating procedures describe individual processes, but do not by themselves determine how one worker should allocate setup tasks across batches and shifts. SATO takes reviewer-approved SOP nodes and requested batch counts, offers shift options with feasible continuations, and turns model selections into validated, batch-specific work orders.
 
